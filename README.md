@@ -2,6 +2,8 @@
 
 BepInEx mod for the game Peripeteia. Guns load loose rounds straight from your ammo boxes.
 
+**Download:** [No Magazines on ModDB](https://www.moddb.com/games/peripeteia/addons/no-magazines)
+
 See [README.txt](README.txt) for the full guide, settings and changelog.
 
 ## Install
